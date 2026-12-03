@@ -162,10 +162,10 @@ h1{margin:0;font-size:20px;font-weight:900;letter-spacing:-.02em;flex:1;min-widt
 .nowtxt{font-weight:900;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .nowtxt mark{background:var(--accent);color:#000;padding:1px 6px;border-radius:6px;font-weight:900}
 .nowleft{font-size:12px;font-weight:700;background:var(--bg);padding:3px 8px;border-radius:999px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.ev .now-tag{font-size:10.5px;font-weight:900;color:var(--danger);line-height:1;letter-spacing:.03em}
-.ev.tight .now-tag{font-size:10px;align-self:center;margin-right:2px}
-.app:not(.edit):not(.capture) .ev.is-now{background:var(--c);background:color-mix(in srgb,var(--c) 72%,#fff);
-  border-left-width:5px;outline:2px solid #000;box-shadow:0 4px 12px rgba(0,0,0,.22);z-index:4}
+.ev .now-tag{position:absolute;top:-11px;left:2px;background:#e03131;color:#fff;font-size:9.5px;font-weight:900;
+  padding:1px 6px;border-radius:999px;line-height:1.25;letter-spacing:.03em;box-shadow:0 1px 3px rgba(0,0,0,.2);pointer-events:none}
+.app:not(.edit):not(.capture) .ev.is-now{background:var(--c);background:color-mix(in srgb,var(--c) 74%,#fff);
+  border-left-width:5px;outline:2.5px solid #e03131;box-shadow:0 4px 12px rgba(224,49,49,.28);z-index:5;overflow:visible}
 .app.capture .nowbar,.app.capture .now-tag,.app.capture .today-badge,.app.capture #sizeBtn,.app.capture #status,.app.capture #modeBtn,.app.capture #cancelEditBtn{display:none!important}
 .app.edit .today-badge{display:none!important}
 .dayhead>div:not(:first-child){display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
