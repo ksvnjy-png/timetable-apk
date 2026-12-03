@@ -1,0 +1,2 @@
+rootProject.name = "SeoheeTimetable"
+include(":app")
