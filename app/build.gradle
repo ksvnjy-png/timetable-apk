@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.seohee.timetable'
+    namespace 'com.app.timetable'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.seohee.timetable"
+        applicationId "com.app.timetable"
         minSdk 24
         targetSdk 34
         versionCode 1
